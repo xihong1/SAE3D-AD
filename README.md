@@ -1,6 +1,6 @@
 # SAE3D-AD
 
-**Improving 3D Anomaly Detection by Sparse 2D Features** — ICASSP 2026 投稿
+**Improving 3D Anomaly Detection by Sparse 2D Features**
 
 SAE3D-AD 是一个面向 3D 点云工业异常检测的框架：把**冻结的 2D 视觉基础模型（DINOv2）**的多视角特征，通过**BatchTopK 稀疏自编码器（SAE）**建模为每类正常的稀疏字典，用**重建残差**作为异常分数，再经 3D↔2D 对应关系反投影回点云，得到点级定位与对象级检测结果。框架不训练任何 3D 主干，仅在每类少量正常样本上训练轻量 SAE。
 
@@ -58,7 +58,7 @@ SAE3D-AD/
     └── multiview_anomalyshapenet_add3view.py
 ```
 
-> 仓库**不包含**数据集、渲染结果、SAE 权重、训练日志与评估结果（`result_all/`、`sae_models/`、`logs/` 等），均需按下文流程在本地生成。
+
 
 ---
 

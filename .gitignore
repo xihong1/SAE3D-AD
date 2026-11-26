@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# 训练产物 / 权重 / 日志
+result/
+result_all/
+sae_models/
+logs/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.log
+events.out.tfevents.*
+
+# 数据集与渲染结果
+data/
+*rendered*/
+*.pcd
+*.ply
+*.tiff
+*.npz
+*.npy
+*.png
+*.jpg
+*.jpeg
+
+# 可视化输出
+*.csv
+*.json
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

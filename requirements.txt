@@ -1,0 +1,27 @@
+# ============================================================
+# SAE3D-AD 核心依赖
+# conda 环境: 3dsae (Python 3.10)
+#
+# torch / torchvision 为 cu126 编译版，须从 PyTorch 官方 CUDA 源安装：
+#   pip install -r requirements.txt
+# 若直连 PyPI 较慢，其余包可改用清华镜像：
+#   pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+# ============================================================
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+# ---- 深度学习核心 ----
+torch==2.8.0+cu126
+torchvision==0.23.0+cu126
+numpy==1.26.4
+
+# ---- 主流程 ----
+opencv-python==4.8.1.78
+open3d==0.19.0
+scikit-learn==1.7.1
+pillow==12.3.0
+tqdm==4.70.0
+tensorboard==2.20.0
+matplotlib==3.10.6
+
+# ---- 数据预处理 (mut_view/utils.py) ----
+tifffile
